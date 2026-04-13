@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario POO</title>
+    <link rel="stylesheet" href="shopping.css">
+</head>
+
+<body>
+
+    <h2>Alta de Producto</h2>
+    <input id="nombre" placeholder="Nombre">
+    <input id="cantidad" type="number" placeholder="Cantidad Inicial">
+    <input id="precio" type="number" placeholder="Precio">
+    <input id="imagen" placeholder="URL Imagen">
+    <button onclick="agregarProducto()">Agregar al Inventario</button>
+
+    <hr>
+
+    <h2>Inventario Disponible</h2>
+    <ul id="lista"></ul>
+
+    <hr>
+
+    <h2>Carrito de Compras</h2>
+    <ul id="lista-carrito"></ul>
+    <h3 id="total-carrito">Total: $0.00</h3>
+
+    <button onclick="imprimir()">Imprimir Recibo</button>
+    
+    <script src="inventario.js" defer></script>
+</body>
+
+</html>

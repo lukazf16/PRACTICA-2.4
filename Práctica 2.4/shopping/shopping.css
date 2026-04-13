@@ -1,0 +1,139 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    max-width: 800px; 
+    margin: 0 auto; 
+    padding: 30px 20px;
+}
+
+h2 {
+    color: #2c3e50;
+    border-bottom: 3px solid #27ae60;
+    padding-bottom: 5px;
+    margin-top: 0;
+}
+
+input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #27ae60;
+    box-shadow: 0 0 5px rgba(39, 174, 96, 0.3);
+}
+
+button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #219150;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+#lista {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+#lista li {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    transition: box-shadow 0.3s;
+}
+
+#lista li:hover {
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+#lista img {
+    border-radius: 5px;
+    object-fit: cover;
+    width: 80px;
+    height: 80px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#lista input[type="number"] {
+    width: 80px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+#lista button {
+    background-color: #e67e22; /* Naranja de carrito de súper */
+    width: auto;
+}
+
+#lista button:hover {
+    background-color: #d35400;
+}
+
+#lista-carrito {
+    list-style: none;
+    padding: 15px;
+    background: #fff8e7; 
+    border: 1px dashed #bdc3c7;
+    border-radius: 5px;
+}
+
+#lista-carrito li {
+    padding: 10px 0;
+    border-bottom: 1px dashed #ccc;
+    font-family: 'Courier New', Courier, monospace; 
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+#lista-carrito li:last-child {
+    border-bottom: none;
+}
+
+#total-carrito {
+    text-align: right;
+    font-size: 24px;
+    color: #c0392b;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+}
+
+hr {
+    display: none;
+}
